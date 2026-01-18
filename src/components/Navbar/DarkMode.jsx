@@ -7,7 +7,7 @@ const DarkMode = () => {
     localStorage.getItem("theme") ? localStorage.getItem("theme") : "light"
   );
 
-  const element = document.documentElement; // html element
+  const element = document.documentElement; 
 
   React.useEffect(() => {
     if (theme === "dark") {
@@ -25,7 +25,7 @@ const DarkMode = () => {
         src={LightButton}
         alt=""
         onClick={() => setTheme(theme === "light" ? "dark" : "light")}
-        className={`w-12 cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300 absolute right-0 z-10 ${
+        className={`w-[5rem] h-[2rem] cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300 absolute right-0 z-10 ${
           theme === "dark" ? "opacity-0" : "opacity-100"
         } `}
       />
@@ -33,7 +33,7 @@ const DarkMode = () => {
         src={DarkButton}
         alt=""
         onClick={() => setTheme(theme === "light" ? "dark" : "light")}
-        className="w-12 cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300"
+        className="w-[5rem] h-[2rem] cursor-pointer drop-shadow-[1px_1px_1px_rgba(0,0,0,0.1)] transition-all duration-300"
       />
     </div>
   );

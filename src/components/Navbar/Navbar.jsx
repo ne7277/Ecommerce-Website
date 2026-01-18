@@ -14,7 +14,7 @@ const Menu = [
   },
   {
     id: 2,
-    name: "Top Rated",
+    name: "Womens Wear",
     link: "/#services",
   },
   {
@@ -24,12 +24,12 @@ const Menu = [
   },
   {
     id: 3,
-    name: "Mens Wear",
+    name: "Men's Wear",
     link: "/#",
   },
   {
     id: 3,
-    name: "Electronics",
+    name: "Footwear",
     link: "/#",
   },
 ];
@@ -54,14 +54,14 @@ const DropdownLinks = [
 
 const Navbar = ({ handleOrderPopup }) => {
   return (
-    <div className="shadow-md bg-white dark:bg-slate-800 dark:text-white duration-200 relative z-40">
+    <div className="shadow-md bg-white dark:bg-blue-950 dark:text-white duration-200 relative z-40">
       {/* upper Navbar */}
       <div className="bg-primary/40 py-2">
         <div className="container flex justify-between items-center">
           <div>
             <a href="#" className="font-bold text-xl items-center flex gap-1">
               <FiShoppingBag size="30" />
-              ShopMe
+              StyleMart
             </a>
           </div>
 

@@ -5,14 +5,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#4263eb",
+        primary: "#374c9fff",
         secondary: "#63e6be",
       },
       container: {
         center: true,
         padding: {
           DEFAULT: "1rem",
-          sm: "3rem",
+          sm: "5rem",
         },
       },
     },
